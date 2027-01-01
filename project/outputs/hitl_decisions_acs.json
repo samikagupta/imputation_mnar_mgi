@@ -1,0 +1,102 @@
+{
+  "case": "acs",
+  "generated_at": "2026-06-24T16:15:04",
+  "anchor_cut": 11.888625282853006,
+  "subgroups": {
+    "Other (Male)": {
+      "mechanism": "MNAR",
+      "k": 2.3,
+      "alpha1": 0.0701
+    },
+    "NHPI (Male)": {
+      "mechanism": "MAR",
+      "k": 1.0,
+      "alpha1": 0.0
+    },
+    "Black (Female)": {
+      "mechanism": "MAR",
+      "k": 1.0,
+      "alpha1": 0.0
+    },
+    "Other (Female)": {
+      "mechanism": "MNAR",
+      "k": 2.7,
+      "alpha1": 0.0835
+    },
+    "NHPI (Female)": {
+      "mechanism": "MAR",
+      "k": 1.0,
+      "alpha1": 0.0
+    },
+    "Black (Male)": {
+      "mechanism": "MNAR",
+      "k": 1.6,
+      "alpha1": 0.0395
+    },
+    "AIAN (Male)": {
+      "mechanism": "MNAR",
+      "k": 1.3,
+      "alpha1": 0.0221
+    },
+    "AIAN (Female)": {
+      "mechanism": "MNAR",
+      "k": 1.7,
+      "alpha1": 0.0446
+    }
+  },
+  "arcs": {
+    "kept": {
+      "EDUC": true,
+      "MARRIED": true,
+      "EMPLOYED": true
+    },
+    "classification": {
+      "strong": [
+        "EDUC",
+        "MARRIED",
+        "EMPLOYED"
+      ],
+      "borderline": [
+        "AGE"
+      ],
+      "null": [
+        "FEMALE"
+      ]
+    },
+    "significance": {
+      "EDUC": {
+        "OR": 0.96,
+        "p": 0.0,
+        "label": "education",
+        "phrase": "education"
+      },
+      "MARRIED": {
+        "OR": 0.7,
+        "p": 0.0,
+        "label": "being married",
+        "phrase": "being married"
+      },
+      "EMPLOYED": {
+        "OR": 1.18,
+        "p": 0.0,
+        "label": "being employed",
+        "phrase": "being employed"
+      },
+      "AGE": {
+        "OR": 1.0,
+        "p": 0.033,
+        "label": "age",
+        "phrase": "age"
+      },
+      "FEMALE": {
+        "OR": 1.0,
+        "p": 0.9985,
+        "label": "female",
+        "phrase": "female"
+      }
+    },
+    "expert_reviewed": [
+      "AGE"
+    ]
+  }
+}

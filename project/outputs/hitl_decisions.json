@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-06-18T19:07:54",
+  "clinical_cut": 10,
+  "subgroups": {
+    "NH Asian (Female)": {
+      "mechanism": "MNAR",
+      "k": 2.5,
+      "alpha1": 0.0916
+    },
+    "Other Hispanic (Female)": {
+      "mechanism": "MNAR",
+      "k": 1.5,
+      "alpha1": 0.0405
+    },
+    "NH Asian (Male)": {
+      "mechanism": "MNAR",
+      "k": 2.5,
+      "alpha1": 0.0916
+    },
+    "NH Black (Female)": {
+      "mechanism": "MNAR",
+      "k": 1.5,
+      "alpha1": 0.0405
+    },
+    "Other Hispanic (Male)": {
+      "mechanism": "MNAR",
+      "k": 1.5,
+      "alpha1": 0.0405
+    },
+    "Mexican American (Female)": {
+      "mechanism": "MAR",
+      "k": 1.0,
+      "alpha1": 0.0
+    }
+  },
+  "cit_lowers_score_is_real": false,
+  "arcs": {
+    "kept": {
+      "INTRP": true,
+      "ASSIST": true,
+      "CIT": false
+    },
+    "classification": {
+      "strong": [
+        "ASSIST",
+        "INTRP",
+        "INC"
+      ],
+      "borderline": [
+        "CIT"
+      ],
+      "null": [
+        "AGE"
+      ]
+    },
+    "significance": {
+      "ASSIST": {
+        "OR": 11.49,
+        "p": 0.0,
+        "label": "needing assistance (frailty/health)",
+        "phrase": "a patient needing assistance to answer"
+      },
+      "INTRP": {
+        "OR": 2.16,
+        "p": 0.0007,
+        "label": "needing an interpreter (language barrier)",
+        "phrase": "a patient needing an interpreter"
+      },
+      "CIT": {
+        "OR": 1.46,
+        "p": 0.0299,
+        "label": "being a non-citizen (cultural distance)",
+        "phrase": "being a non-citizen"
+      },
+      "INC": {
+        "OR": 0.87,
+        "p": 0.0009,
+        "label": "income",
+        "phrase": "lower income"
+      },
+      "AGE": {
+        "OR": 1.0,
+        "p": 0.2782,
+        "label": "age",
+        "phrase": "older age"
+      }
+    },
+    "expert_reviewed": [
+      "CIT"
+    ]
+  }
+}
