@@ -74,8 +74,7 @@ NARFCS needs R (results produced with R 4.2.2) and the `mice` package (3.16.0):
 
 ## Run the experiments
 
-Replicates: 50 for PHQ-9 and PIR, 32 elsewhere. Runtimes are for an 8-core laptop with 8 GB
-of memory. Results are written to `project/outputs/` and `project/experiments/*/outputs/`.
+Replicates: 32 everywhere.
 
 Replicate *r* always uses seed *r*, so a rerun reproduces the per-replicate values exactly
 for MGI, MICE, NARFCS, MissForest, GAIN and mean imputation. not-MIWAE and the OT imputer are
@@ -99,9 +98,7 @@ python project/baselines/run_true_narfcs.py     --case cps --reps 32
 python project/baselines/run_deep_baselines.py  --case cps --reps 32
 ```
 
-Mean imputation on the same masks, once the runs above have finished (runs not done yet, such
-as the optional ESS-Jab case, are skipped):
-
+Mean imputation on the same masks, once the runs above have finished
 ```bash
 python project/experiments/real_rate_benchmark/mean_impute.py
 ```
