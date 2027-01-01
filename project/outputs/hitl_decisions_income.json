@@ -1,0 +1,74 @@
+{
+  "case": "income",
+  "generated_at": "2026-07-06",
+  "anchor_cut": 5.0,
+  "subgroups": {
+    "NH Black (Female)": {
+      "mechanism": "MNAR",
+      "k": 1.2,
+      "alpha1": 0.0365
+    },
+    "NH Asian (Male)": {
+      "mechanism": "MNAR",
+      "k": 0.8,
+      "alpha1": -0.0446
+    },
+    "NH Asian (Female)": {
+      "mechanism": "MNAR",
+      "k": 0.9,
+      "alpha1": -0.0211
+    },
+    "Mexican American (Male)": {
+      "mechanism": "MNAR",
+      "k": 1.3,
+      "alpha1": 0.0525
+    },
+    "NH White (Male)": {
+      "mechanism": "MAR",
+      "k": 1.0,
+      "alpha1": 0.0
+    },
+    "Other/Multi (Male)": {
+      "mechanism": "MAR",
+      "k": 1.0,
+      "alpha1": 0.0
+    },
+    "NH Black (Male)": {
+      "mechanism": "MNAR",
+      "k": 1.2,
+      "alpha1": 0.0365
+    },
+    "Mexican American (Female)": {
+      "mechanism": "MNAR",
+      "k": 1.3,
+      "alpha1": 0.0525
+    },
+    "NH White (Female)": {
+      "mechanism": "MAR",
+      "k": 1.0,
+      "alpha1": 0.0
+    },
+    "Other Hispanic (Male)": {
+      "mechanism": "MNAR",
+      "k": 1.2,
+      "alpha1": 0.0365
+    },
+    "Other Hispanic (Female)": {
+      "mechanism": "MNAR",
+      "k": 1.3,
+      "alpha1": 0.0525
+    },
+    "Other/Multi (Female)": {
+      "mechanism": "MAR",
+      "k": 1.0,
+      "alpha1": 0.0
+    }
+  },
+  "arcs": {
+    "kept": {
+      "NONCIT": true,
+      "EDUC": true,
+      "MARRIED": true
+    }
+  }
+}

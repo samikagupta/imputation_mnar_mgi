@@ -1,0 +1,91 @@
+{
+  "case": "cps",
+  "mechanism": "U-shaped (banded)",
+  "source": "Bollinger, Hirsch, Hokayem & Ziliak (2019, JPE), Figure 9",
+  "uband": [
+    [
+      0.0,
+      0.1,
+      0.4
+    ],
+    [
+      0.1,
+      0.95,
+      0.18
+    ],
+    [
+      0.95,
+      1.0,
+      0.31
+    ]
+  ],
+  "note": "subgroup = U band; p_bands is the measured U masking curve; alpha1 is the per-band local slope used by the MGI correction",
+  "subgroups": {
+    "low": {
+      "mechanism": "MNAR",
+      "alpha1": -0.9778,
+      "p_bands": [
+        [
+          0.0,
+          0.1,
+          0.4
+        ],
+        [
+          0.1,
+          0.95,
+          0.18
+        ],
+        [
+          0.95,
+          1.0,
+          0.31
+        ]
+      ]
+    },
+    "middle": {
+      "mechanism": "MNAR",
+      "alpha1": 0.0,
+      "p_bands": [
+        [
+          0.0,
+          0.1,
+          0.4
+        ],
+        [
+          0.1,
+          0.95,
+          0.18
+        ],
+        [
+          0.95,
+          1.0,
+          0.31
+        ]
+      ]
+    },
+    "high": {
+      "mechanism": "MNAR",
+      "alpha1": 0.5778,
+      "p_bands": [
+        [
+          0.0,
+          0.1,
+          0.4
+        ],
+        [
+          0.1,
+          0.95,
+          0.18
+        ],
+        [
+          0.95,
+          1.0,
+          0.31
+        ]
+      ]
+    }
+  },
+  "arcs": {
+    "kept": {}
+  }
+}
